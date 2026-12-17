@@ -1,0 +1,450 @@
+:root {
+  --bg: #f4f7fa;
+  --surface: #ffffff;
+  --surface-subtle: #eef3f8;
+  --navy-dark: #1d3549;
+  --navy-mid: #2a4a65;
+  --navy-accent: #315a7d;
+  --text: #1f2d3a;
+  --text-muted: #5f7182;
+  --border: #dfe7ef;
+  --shadow: 0 4px 16px rgba(29, 53, 73, 0.08);
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  padding-bottom: 3rem;
+}
+
+/* Header */
+.hero {
+  background: linear-gradient(160deg, #1b3143 0%, #2a4a65 55%, #375c7a 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 2.25rem 1.25rem 2.1rem;
+}
+
+.hero-eyebrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: #c8d8e6;
+  margin-bottom: 0.65rem;
+}
+
+.hero h1 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.5rem;
+}
+
+.hero-sub {
+  font-size: 0.92rem;
+  color: #dce6ef;
+}
+
+/* Sticky Tabs */
+.tab-nav {
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.tab-nav-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0.7rem 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.tab-link {
+  text-decoration: none;
+  color: var(--navy-dark);
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 0.48rem 1.15rem;
+  border-radius: 10px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.tab-link:hover {
+  background: var(--surface-subtle);
+}
+
+.tab-link.active {
+  background: #eaf0f6;
+  color: var(--navy-accent);
+}
+
+/* Container */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.25rem 1rem 0;
+}
+
+/* Original Link Button */
+.original-btn-wrap {
+  text-align: center;
+  margin: 0.25rem 0 1.35rem;
+}
+
+.original-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #ffffff;
+  color: var(--navy-dark);
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 0.75rem 1.75rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 8px rgba(29, 53, 73, 0.06);
+  transition: transform 0.15s, box-shadow 0.2s;
+}
+
+.original-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(29, 53, 73, 0.1);
+}
+
+/* Maintenance Card */
+.maint-card {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  margin-bottom: 1.75rem;
+}
+
+.maint-header {
+  background: linear-gradient(135deg, #243e54 0%, #31516c 100%);
+  color: #ffffff;
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.maint-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.maint-icon svg {
+  width: 24px;
+  height: 24px;
+  stroke: #ffffff;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.maint-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #c8d8e6;
+  margin-bottom: 0.15rem;
+}
+
+.maint-header h2 {
+  font-size: 1.28rem;
+  font-weight: 800;
+}
+
+.maint-body {
+  padding: 1.35rem 1.35rem 1.4rem;
+}
+
+.maint-date {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--navy-mid);
+  margin-bottom: 0.35rem;
+}
+
+.maint-time-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.15rem;
+}
+
+.maint-time {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--navy-dark);
+  letter-spacing: 0.02em;
+}
+
+.maint-time span.dash {
+  color: #a8b7c6;
+  font-weight: 400;
+  margin: 0 0.25rem;
+}
+
+.duration-badge {
+  background: #edf2f7;
+  color: var(--navy-accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.35rem 0.85rem;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.maint-note {
+  background: #f5f8fb;
+  border: 1px solid #e6edf4;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  font-size: 0.88rem;
+  color: var(--text);
+}
+
+.maint-note-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.maint-note-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1.5px solid var(--text-muted);
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.maint-note-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  padding-left: 1.65rem;
+}
+
+/* Section Headers */
+.section-block {
+  margin-bottom: 2rem;
+  scroll-margin-top: 72px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-left: 5px solid var(--navy-accent);
+  padding-left: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.section-header h2 {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--navy-dark);
+}
+
+.section-count {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+/* Content Cards & Accordions */
+.item-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 2px 8px rgba(29, 53, 73, 0.04);
+  margin-bottom: 0.85rem;
+  overflow: hidden;
+}
+
+details.item-card summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1rem 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-weight: 700;
+  color: var(--navy-dark);
+  transition: background-color 0.15s;
+}
+
+details.item-card summary::-webkit-details-marker {
+  display: none;
+}
+
+details.item-card summary:hover {
+  background: #f8fafc;
+}
+
+.summary-left {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.item-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 0.45rem;
+  border-radius: 7px;
+  background: #eaf0f6;
+  color: var(--navy-accent);
+  font-size: 0.8rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.chevron {
+  width: 18px;
+  height: 18px;
+  stroke: var(--text-muted);
+  fill: none;
+  stroke-width: 2;
+  transition: transform 0.2s;
+  flex-shrink: 0;
+}
+
+details[open] .chevron {
+  transform: rotate(180deg);
+}
+
+.details-body {
+  padding: 0.25rem 1.2rem 1.2rem;
+  border-top: 1px solid #eef3f7;
+  font-size: 0.92rem;
+}
+
+.details-body p {
+  margin: 0.65rem 0;
+}
+
+.details-body h3 {
+  font-size: 0.98rem;
+  color: var(--navy-accent);
+  margin: 1rem 0 0.4rem;
+  padding-left: 0.55rem;
+  border-left: 3px solid #9ab4c9;
+}
+
+.details-body h4 {
+  font-size: 0.88rem;
+  color: var(--navy-dark);
+  background: var(--surface-subtle);
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 5px;
+  margin: 0.7rem 0 0.25rem;
+}
+
+.details-body ol,
+.details-body ul {
+  margin: 0.3rem 0 0.65rem 1.35rem;
+}
+
+.details-body li {
+  margin-bottom: 0.3rem;
+}
+
+.sub-alpha {
+  list-style-type: lower-alpha;
+  margin-top: 0.2rem;
+}
+
+/* Simple list card */
+.simple-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.simple-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.85rem 1.15rem;
+  border-bottom: 1px solid #eef3f7;
+  font-size: 0.93rem;
+}
+
+.simple-list li:last-child {
+  border-bottom: none;
+}
+
+/* Original Text Page */
+.raw-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 1.35rem;
+  box-shadow: var(--shadow);
+}
+
+.raw-text {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: var(--text);
+}
+
+.footer {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 480px) {
+  .hero h1 { font-size: 1.6rem; }
+  .maint-time { font-size: 1.55rem; }
+  .tab-nav-inner { gap: 0.35rem; }
+  .tab-link { padding: 0.45rem 0.85rem; font-size: 0.9rem; }
+}
